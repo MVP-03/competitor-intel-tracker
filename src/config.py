@@ -1,0 +1,5 @@
+DATA_DIR       = 'data'
+SNAPSHOTS_DIR  = f'{DATA_DIR}/snapshots'
+COMPETITORS_FILE = f'{DATA_DIR}/competitors.json'
+ALERT_THRESHOLD  = 60.0
+MAX_SNAPSHOT_AGE_DAYS = 7
