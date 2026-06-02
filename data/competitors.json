@@ -1,0 +1,28 @@
+{
+  "competitors": [
+    {
+      "name": "Outreach.io",
+      "slug": "outreach",
+      "tier": "enterprise",
+      "tracked_fields": ["starter_price_per_seat", "pro_price_per_seat", "enterprise_price_per_seat", "free_tier", "annual_discount_pct"]
+    },
+    {
+      "name": "Salesloft",
+      "slug": "salesloft",
+      "tier": "enterprise",
+      "tracked_fields": ["essentials_price_per_seat", "advanced_price_per_seat", "premier_price_per_seat", "free_trial_days", "annual_discount_pct"]
+    },
+    {
+      "name": "Apollo.io",
+      "slug": "apollo",
+      "tier": "smb",
+      "tracked_fields": ["free_credits_per_month", "basic_price_per_seat", "professional_price_per_seat", "organization_price_per_seat", "annual_discount_pct"]
+    },
+    {
+      "name": "Lemlist",
+      "slug": "lemlist",
+      "tier": "smb",
+      "tracked_fields": ["email_outreach_price", "sales_engagement_price", "lemwarm_included", "annual_discount_pct"]
+    }
+  ]
+}
